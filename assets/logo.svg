@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#40916C"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#95D5B2"/>
+      <stop offset="100%" stop-color="#52B788"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#bgGrad)"/>
+  <!-- Bowl -->
+  <path d="M26 62 C26 84, 42 94, 60 94 C78 94, 94 84, 94 62 Z" fill="#FAF7F0"/>
+  <rect x="44" y="92" width="32" height="6" rx="3" fill="#E9E2D0"/>
+  <!-- Leaf / Steam Accent -->
+  <path d="M60 24 C45 32, 42 48, 56 56 C62 46, 65 34, 60 24 Z" fill="url(#leafGrad)"/>
+  <path d="M62 56 C76 50, 82 36, 72 28 C64 36, 60 46, 62 56 Z" fill="#D8F3DC"/>
+  <!-- Subtle camera/vision ring -->
+  <circle cx="60" cy="74" r="7" fill="#2D6A4F" opacity="0.18"/>
+  <circle cx="60" cy="74" r="3.5" fill="#2D6A4F"/>
+</svg>
